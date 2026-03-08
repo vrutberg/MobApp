@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct MobAppApp: App {
+struct MobApp: App {
+    @State var contentViewModel = ContentViewModel()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: contentViewModel)
         }
     }
 }
